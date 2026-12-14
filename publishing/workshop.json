@@ -9,7 +9,7 @@
   ],
   "visibility": "public",
   "publishedfileid": "3823988025",
-  "version": "1.1.0-rc.1",
+  "version": "1.1.0-rc.2+b42.23.0",
   "releaseStatus": "uploaded_verified_public",
   "companionLunchboxVersion": "0.2.0-rc.4",
   "onlineVersion": "1.1.0-rc.1",
@@ -17,8 +17,15 @@
   "lastUploadStatus": "uploaded",
   "retryStatus": "completed",
   "verificationStatus": "verified_public",
-  "content_tree_sha256": "ddfe6f2cbb62fa723a6f10b7e39fb845b96a5fc46608683239cab31ad8941635",
+  "content_tree_sha256": "c83b2fd73c9ac3112d80e85e6a9b9ec6f8dc9933abde29825ef0553ef4a1724c",
   "verified_at": "2026-11-24T06:52:48.408207+08:00",
   "workshop_content_handle": "1408255983333603320",
-  "workshop_updated_at": "2026-11-24T06:52:41+08:00"
+  "workshop_updated_at": "2026-11-24T06:52:41+08:00",
+  "current_update_version": "1.1.0-rc.2+b42.23.0",
+  "current_publication": "publishing/42.23.0-3823988025.json",
+  "current_content_tree_sha256": "c83b2fd73c9ac3112d80e85e6a9b9ec6f8dc9933abde29825ef0553ef4a1724c",
+  "current_mod_versions": {
+    "SuQingContainerUpgrade_4221": "1.1.0-rc.2"
+  },
+  "workshop_updated_at_bjt": "2026-12-15 00:20:19"
 }

@@ -1,0 +1,11 @@
+name=蘇清的容器升级 | SuQing's Container Upgrades v1.1.0-rc.2 [B42.23.0 SP]
+namezh=蘇清的容器升级 | SuQing's Container Upgrades v1.1.0-rc.2 [B42.23.0 单人 / SP]
+id=SuQingContainerUpgrade_4221
+author=Local gameplay addition
+modversion=1.1.0-rc.2
+icon=icon.png
+poster=poster.png
+loadModAfter=FantasyWorkshopVS42_4.0,4123567854998,TheyKnewContinued,BackpackSystemB42,SuPrimitiveEquipment,RaccoonCityB42,Neat_Crafting,CleanUI,Codex_InventoryTransferPerformance_4221,TarkovCombatStims,CodexCBRTIndependent_4221,HavenFall
+description=普通随身容器五档升级与还原。猫猫的帆布背包与归来之地大背包走 EX，原有普通升级仍可还原。 | Five ordinary upgrade tiers and restoration for portable containers. MaoMao and HavenFall large backpacks use EX and retain ordinary restoration. B42.23.0 SP.
+versionMin=42.23.0
+versionMax=42.23.0

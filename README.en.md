@@ -1,10 +1,21 @@
 # 蘇清的容器升级模组 | SuQing's Container Upgrades Mod
 
+[简体中文](README.md) · [English](README.en.md)
+
+## B42.23.0 · 2026-12-15
+
+[3823988025 · 1.1.0-rc.2+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3823988025) · [SHA-256](publishing/42.23.0-3823988025.json)
+
+Adds a 42.23.0 branch with the existing Mod IDs and keeps previous builds. Includes the rc.2 compatibility checks for standard and EX upgrades.Version selection, Lua and configuration were checked offline. In-game checks are pending.
+
+The [branch manifest](publishing/branches-42.23.0.json) lists Workshop file hashes. Install the complete release from the original Workshop page linked above. Some assets and compiled files are distributed in the Workshop package only.
+
+---
+
 ## 1.1.0-rc.1 hotfix · 2026-11-24
 
 MaoMao's Canvas Backpack and HavenFall's large backpacks return to EX. Restore any existing ordinary upgrade with its original recipe and collect the refund before applying EX. HavenFall waist packs still use ordinary upgrades. The maintainer tested this change in a B42.22.2 single-player save.
 
-[简体中文](README.md) · [English](README.en.md)
 
 > **This mod greatly changes realism and balance. Add it with care. It is intended for players who enjoy collecting and stockpiling supplies.**
 >

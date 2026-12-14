@@ -1,0 +1,16 @@
+{
+  "app_id": 108600,
+  "workshop_id": "3823988025",
+  "version": "1.1.0-rc.2+b42.23.0",
+  "workshop_manifest": "3188502160791159469",
+  "content_tree_sha256": "c83b2fd73c9ac3112d80e85e6a9b9ec6f8dc9933abde29825ef0553ef4a1724c",
+  "mod_versions": {
+    "SuQingContainerUpgrade_4221": "1.1.0-rc.2"
+  },
+  "content_bytes": 5934255,
+  "content_file_count": 65,
+  "verified_at_bjt": "2026-12-15 00:21:44",
+  "published_at_bjt": "2026-12-15 00:20:19",
+  "anonymous_download_matches": true,
+  "in_game_tested": false
+}

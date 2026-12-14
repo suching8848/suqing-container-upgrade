@@ -8,11 +8,22 @@
 
 # 蘇清的容器升级模组 | SuQing's Container Upgrades Mod
 
+[简体中文](README.md) · [English](README.en.md)
+
+## B42.23.0 · 2026-12-15
+
+[3823988025 · 1.1.0-rc.2+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3823988025) · [SHA-256](publishing/42.23.0-3823988025.json)
+
+新增 42.23.0 分支，保留旧版分支与 Mod ID。同步普通容器升级 rc.2，保留与 EX 的分工。已离线检查版本选择、Lua 编译和配置，实机待验收。
+
+[分支文件清单](publishing/branches-42.23.0.json)列出工坊文件及校验值。完整安装包请使用上面的原工坊条目。部分资源和编译产物仅随工坊包分发。
+
+---
+
 ## 1.1.0-rc.1 热修 · 2026-11-24
 
 猫猫的帆布背包与归来之地大背包恢复 EX 超级升级。已做的普通升级可从原配方还原并领取实付返料，之后再做 EX。归来之地前后腰包继续使用普通升级。本轮由维护者在 B42.22.2 单人档内验收。
 
-[简体中文](README.md) · [English](README.en.md)
 
 <img src="SuQingContainerUpgrade/42/icon.png" alt="蘇清头像图标" width="88" align="right">
 
