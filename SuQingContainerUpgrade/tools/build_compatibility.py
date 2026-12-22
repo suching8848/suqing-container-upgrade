@@ -303,15 +303,20 @@ def merge_portable_expansion(registry, rows, active, retired, positioned):
     additions = expansion['items']
     id_map = {row['fullType']: row for row in additions}
     previous_ids = {row['fullType'] for row in rows}
-    check(len(id_map) == len(additions) == 82 and not (previous_ids & id_map.keys()),
-          'B42.22 ordinary expansion contains duplicates or missed items')
+    check(len(id_map) == len(additions) == 118 and not (previous_ids & id_map.keys()),
+          'Portable ordinary expansion contains duplicates or missed items')
     check({name for name, row in id_map.items() if row['status'] == 'restoreOnly'} == EX_BACKPACKS,
-          'B42.22 EX backpack restore scope differs')
+          'Portable EX backpack restore scope differs')
+    reviewed = [row for row in additions if row['batch'] == 'portable_4223']
+    check(Counter(row['provider'] for row in reviewed) == Counter({
+        'GFL2Exilium': 3, 'CampingHikingExpanded': 15, 'TorontoCase': 16,
+        'NomadBedding': 1, 'FantasyWorkshopVS42_4.0': 1}),
+        'B42.23 external container inventory differs')
     provider_counts = Counter((row['provider'], row['status']) for row in additions)
     check(provider_counts == Counter({(key, status): count
           for key, meta in expansion['providers'].items() for status, count in meta['counts'].items()})
           and all(meta['total'] == sum(meta['counts'].values()) for meta in expansion['providers'].values()),
-          'B42.22 provider audit differs')
+          'Portable provider audit differs')
     for name, row in id_map.items():
         restrictions = row['restrictions']
         check(re.fullmatch(r'[A-Za-z0-9_]+\.[A-Za-z0-9_]+', name)
@@ -319,11 +324,11 @@ def merge_portable_expansion(registry, rows, active, retired, positioned):
               and re.fullmatch('[0-9a-f]{64}', row['sourceSha256']),
               'Invalid audited portable container: ' + name)
         check(row['sourceBindingSha256'] == digest({key: row.get(key) for key in SOURCE_KEYS}),
-              'B42.22 source binding differs: ' + name)
+              'Portable source binding differs: ' + name)
         check(row['requireEmptyFluid'] is restrictions['fluidComponent']
               and row['targetCapacityV'] == safe_v(row)
               and row['profile'] == ('native_capacity' if row['capacity'] >= 50 else 'mod_container'),
-              'B42.22 container policy differs: ' + name)
+              'Portable container policy differs: ' + name)
         check(0 < row['weight'] < 50 and 0 <= row['weightReduction'] <= 100,
               'Invalid source stats: ' + name)
         pair = row.get('positionPair')
@@ -407,6 +412,9 @@ def render():
     lines += ['    },', '    portableSources = {']
     for row in expansion:
         guards = []
+        if row['provider'] in ('CampingHikingExpanded', 'TorontoCase'):
+            kind = 'camp' if row['provider'] == 'CampingHikingExpanded' else 'case'
+            guards.append('bridge = "' + kind + '"')
         if row['restrictions']['maxItemSize'] is not None:
             guards.append('maxItemSize = ' + str(row['restrictions']['maxItemSize']))
         if row.get('positionPair'):
@@ -457,7 +465,7 @@ def render():
             display_v(row) if row['status'] == 'active' else '', row['capacityMode'],
             restriction_text(row), row.get('positionPair', ''), row['reason'], row['source']])
     supported = ['蘇清的容器升级 ' + registry['modVersion'] + ' 最终适配物品名单', '',
-        f'B42.22单人候选版。普通线路共{len(active)}个完整ID，包括原版84和模组{active_mod_count}。',
+        f'B42.23.0 单人版。普通线路共{len(active)}个完整ID，包括原版84和模组{active_mod_count}。',
         '传奇系列、猫猫背包和HavenFall大背包由EX处理，已做的普通升级可在普通配方还原。',
         f'完整分类共{len(rows)}项（含仅还原{len(retired)}、排除18），见适配名单.csv。',
         '规格均为源脚本默认值，实际实例/沙盒可能不同；V不降低已有容量或减重。',
@@ -476,7 +484,7 @@ def render():
                 + ' | ' + restriction_text(row))
         supported.append('')
     stats = ['蘇清的容器升级 ' + registry['modVersion'] + ' 适配统计', '',
-        f'B42.22单人候选版，普通线路共{len(active)}个明确物品ID。',
+        f'B42.23.0 单人版，普通线路共{len(active)}个明确物品ID。',
         '多人/联机未验证；本包不修改工坊原件或自动改写存档与启用名单。',
         '唯一人工维护清单：compatibility/registry.json；由build_compatibility.py确定性生成运行时和报告。',
         f'全量来源共{len(rows)}个完整ID，包括原版86和已审计模组{len(rows)-86}。',
@@ -499,13 +507,18 @@ def render():
         '二维衣橱8条精确改码配方保留内容引用、外观与强化记录；主库存且卸下后改码，超载/异常回滚。',
         '自动装弹机构保留有效定义2/91与原5发装填周期，不安装旧自动喂弹或新的tick逻辑。',
         '原生新制作将背包当材料消耗时请先还原已有强化（例如近轨航行背包材料）；不会把所有合成泛化为属性继承。',
-        '仍使用原生制作入口；不增加右键/悬浮/Halo/Say提示，不周期扫描。', '',
+        '仍使用原生制作入口；提供右键检查；仅启用露营联动时在上游每分钟重设后复核随身容器。', '',
         '完整分类见适配名单.csv，普通线路物品见最终适配物品名单.txt。',
         '此前代表项已进行单人客户端测试；新增项的离线/API验证不代表真实显示、实际换弹或保存重进验收。', '']
     outputs = {LUA: lua.encode('ascii'), RECIPES: script.encode('utf-8'),
         ROOT / '适配名单.csv': stream.getvalue().encode('utf-8-sig'),
         ROOT / '适配统计.txt': '\n'.join(stats).encode('utf-8'),
         ROOT / '最终适配物品名单.txt': '\n'.join(supported).encode('utf-8')}
+    # Some installations also carry a version-specific branch.
+    if (ROOT / '42.23/mod.info').is_file():
+        # Keep the original B42.21 and B42.22 Workshop branch intact.
+        for path in (LUA, RECIPES):
+            outputs[ROOT / '42.23' / path.relative_to(ROOT / '42')] = outputs.pop(path)
     return outputs, registry
 
 

@@ -1,16 +1,45 @@
 {
   "app_id": 108600,
   "workshop_id": "3823988025",
-  "version": "1.1.0-rc.2+b42.23.0",
-  "workshop_manifest": "3188502160791159469",
-  "content_tree_sha256": "c83b2fd73c9ac3112d80e85e6a9b9ec6f8dc9933abde29825ef0553ef4a1724c",
+  "version": "1.1.0-rc.2+b42.23.0.catalog.20261222",
+  "workshop_manifest": "5093549184095759469",
+  "content_tree_sha256": "c9482bb4545d1a02e151e51550a158cca9390bfaaeca22191c54fe8554bc95f1",
   "mod_versions": {
     "SuQingContainerUpgrade_4221": "1.1.0-rc.2"
   },
-  "content_bytes": 5934255,
+  "content_bytes": 6040004,
   "content_file_count": 65,
-  "verified_at_bjt": "2026-12-15 00:21:44",
-  "published_at_bjt": "2026-12-15 00:20:19",
+  "verified_at_bjt": "2026-12-23 01:13:10",
+  "published_at_bjt": "2026-12-23T01:11:25+08:00",
   "anonymous_download_matches": true,
-  "in_game_tested": false
+  "in_game_tested": false,
+  "previous_workshop_manifest": "3188502160791159469",
+  "changed_mod_ids": [
+    "SuQingContainerUpgrade_4221"
+  ],
+  "changed_files": [
+    "mods/SuQingContainerUpgrade/42.23/media/lua/shared/SuQingContainerUpgrade/Compatibility.lua",
+    "mods/SuQingContainerUpgrade/42.23/media/lua/shared/SuQingContainerUpgrade/Core.lua",
+    "mods/SuQingContainerUpgrade/42.23/media/lua/shared/SuQingContainerUpgrade/Dynamic.lua",
+    "mods/SuQingContainerUpgrade/42.23/media/scripts/SuQingContainerUpgrade.txt",
+    "mods/SuQingContainerUpgrade/CHANGELOG.txt",
+    "mods/SuQingContainerUpgrade/README.txt",
+    "mods/SuQingContainerUpgrade/compatibility/registry.json",
+    "mods/SuQingContainerUpgrade/tools/build_compatibility.py",
+    "mods/SuQingContainerUpgrade/最终适配物品名单.txt",
+    "mods/SuQingContainerUpgrade/适配名单.csv",
+    "mods/SuQingContainerUpgrade/适配统计.txt"
+  ],
+  "added_mod_ids": [],
+  "workshop_description_sha256": "2a5996b809613dcd994a0f1a3a51e992d08f38a1eaa16d2b1c78bf8443be09a3",
+  "offline_tests": {
+    "lua_compilation": true,
+    "json_parsing": true,
+    "catalog": {
+      "active": 270,
+      "restore_only": 22,
+      "excluded": 18,
+      "generated_files_match": true
+    }
+  }
 }

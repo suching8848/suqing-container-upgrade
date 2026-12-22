@@ -231,6 +231,11 @@ end
 local function checkTarget(item, character, allowInconsistent, allowRetired)
     if not C.IsSinglePlayer() then return false, "multiplayer" end
     if not C.IsSupported(item) and not (allowRetired and C.IsManaged(item)) then return false, "unsupported" end
+    local policy = C.compatibility.portableSources[item:getFullType()]
+    if not allowRetired and policy and policy.bridge and
+        (not C.Dynamic or not C.Dynamic.BridgeReady or not C.Dynamic.BridgeReady(policy.bridge, item:getFullType())) then
+        return false, "dynamic_not_ready"
+    end
     if not allowRetired and item:getModData().ExSuQingBackpackSuperUpgrade ~= nil then
         return false, "restore_ex_first"
     end

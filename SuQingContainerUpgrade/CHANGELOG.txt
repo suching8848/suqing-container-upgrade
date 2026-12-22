@@ -1,3 +1,9 @@
+1.1.0-rc.2 · 2026-12-22
+
+B42.23.0 单人更新。普通升级新增 36 个 ID，合计 270 个。包括少前 2 的夏安偶像斜挎痛包、披萨先生双肩包和毛绒小熊背包，15 款露营背包、16 款 TorontoCase 箱子、游牧保冷箱和幻想工坊 nan17 胸挂。夏安从Ⅲ开始，两款大背包仅提升减重。露营背包在上游每分钟重设后复核有效记录，箱子保留原有功能。游牧保冷箱须先清空物品和融水。所有来源模组均可选，未改 EX 路线。核心接口仍为 rc.2。待进档验收。
+
+B42.23.0 single-player update. Adds 36 IDs for 270 ordinary upgrades. Covers three GFL2 bags, 15 camping backpacks, 16 TorontoCase containers, the Nomad Cooler and the Fantasy Workshop nan17 chest rig. Cheyanne starts at tier III. The two large GFL2 packs retain native capacity. Valid upgrades survive the camping minute reset and case synchronization. Empty the cooler and drain its meltwater first. Providers remain optional. EX routing and the rc.2 API are unchanged. In-game checks pending.
+
 1.1.0-rc.1 · 2026-11-24
 
 猫猫的帆布背包与归来之地大背包恢复 EX 超级升级。已做的普通升级可从原配方还原并领取既有返料，之后再做 EX。归来之地前后腰包继续使用普通升级。

@@ -1,5 +1,11 @@
 # 更新记录
 
+## 1.1.0-rc.2+b42.23.0.catalog.20261222 · 2026-12-23
+
+普通升级新增 36 个随身容器，共 270 个。支持少前 2 夏安偶像斜挎痛包等 3 款背包、15 款露营背包、16 款 TorontoCase 箱子、游牧保冷箱和 nan17 胸挂。夏安从强化Ⅲ开始。保留高于目标的原有属性。
+
+Adds 36 portable containers for 270 ordinary upgrades. Includes three GFL2 bags, 15 camping packs, 16 TorontoCase cases, the Nomad cooler and the nan17 rig. The Cheyanne satchel starts at tier III. Existing higher stats are preserved.
+
 ## 1.1.0-rc.1 · 2026-11-24
 
 猫猫的帆布背包与归来之地大背包恢复 EX 超级升级。已做的普通升级可从原配方还原并领取既有返料，之后再做 EX。归来之地前后腰包继续使用普通升级。

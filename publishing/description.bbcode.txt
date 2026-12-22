@@ -1,8 +1,12 @@
-[h1]蘇清的容器升级 | SuQing's Container Upgrades v1.1.0-rc.1[/h1]
+[b]B42.23.0 · 单人 / Single-player[/b]
+B42.23 新增 36 个随身容器，含夏安偶像斜挎痛包。离线通过，实机待验。
+B42.23 adds 36 portable containers, including the Cheyanne satchel. Offline checks passed. In-game testing pending.
+
+[h1]蘇清的容器升级 | SuQing's Container Upgrades v1.1.0-rc.2[/h1]
 [h2]中文[/h2]
-[b]明显改变负重平衡，适合收集、囤积玩家。适用 B42.21–42.22 单人。本轮分流修复已在 B42.22.2 正式单人档验证。多人和专服未验证。[/b]
+[b]明显改变负重平衡，适合收集、囤积玩家。适用 B42.21–42.23.0 单人。本轮分流修复已在 B42.22.2 正式单人档验证。多人和专服未验证。[/b]
 用布、皮革和线逐档强化已有可穿戴容器及指定单手返鲜餐盒，保留原物品，使用原生“蘇清”制作分类和快捷入口。无自建菜单或EX档。
-支持 234 个精确 ID（原版 84、模组 150）。274 项分类另含 22 项仅还原和 18 项排除。8 条原生尺寸转换保留有效记录。来源模组按需另装。
+支持 270 个精确 ID（原版 84、模组 186）。310 项分类另含 22 项仅还原和 18 项排除。8 条原生尺寸转换保留有效记录。来源模组按需另装。
 [h3]2026-11-24 热修[/h3]
 猫猫的帆布背包与归来之地大背包恢复 EX 超级升级。已做的普通升级可从原配方还原并领取实付返料，之后再做 EX。归来之地前后腰包继续使用普通升级。 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3832223700]背包超级升级[/url]
 [h3]1.0.3返鲜餐盒支持[/h3]
@@ -21,9 +25,9 @@ Mod ID：SuQingContainerUpgrade_4221。订阅/手动安装二选一，停用重�
 [url=https://github.com/suching8848/suqing-container-upgrade]完整名单、依赖、测试与历史配置说明 / Source and full documentation[/url]
 
 [h2]English[/h2]
-[b]Strongly changes carrying balance; for collectors and stockpilers. B42.21–42.22 single-player. The recipe routing hotfix was tested in a B42.22.2 single-player save. Multiplayer and dedicated servers remain untested.[/b]
+[b]Strongly changes carrying balance; for collectors and stockpilers. B42.21–42.23.0 single-player. The recipe routing hotfix was tested in a B42.22.2 single-player save. Multiplayer and dedicated servers remain untested.[/b]
 Upgrade existing wearables and the specified one-handed freshness lunchbox with cloth, leather and thread. Keeps the original item; native crafting category/quick entry, no custom menu or EX tiers.
-Supports 234 exact IDs, including 84 vanilla and 150 mod items. The 274-entry classification also includes 22 restore-only IDs and 18 exclusions. Eight native size conversions retain valid records. Item providers are optional.
+Supports 270 exact IDs, including 84 vanilla and 186 mod items. The 310-entry classification also includes 22 restore-only IDs and 18 exclusions. Eight native size conversions retain valid records. Item providers are optional.
 [h3]2026-11-24 hotfix[/h3]
 MaoMao's Canvas Backpack and HavenFall's large backpacks return to EX. Restore any existing ordinary upgrade with its original recipe and collect the refund before applying EX. HavenFall waist packs still use ordinary upgrades. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3832223700]Backpack Super Upgrades[/url]
 [h3]1.0.3 freshness lunchbox support[/h3]

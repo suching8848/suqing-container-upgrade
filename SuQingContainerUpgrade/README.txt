@@ -1,4 +1,16 @@
-蘇清的容器升级 1.1.0-rc.1 — Build 42.22.2 单人
+1.1.0-rc.2 · 2026-12-22
+
+B42.23.0 单人更新。普通升级新增 36 个 ID，合计 270 个。包括少前 2 的夏安偶像斜挎痛包、披萨先生双肩包和毛绒小熊背包，15 款露营背包、16 款 TorontoCase 箱子、游牧保冷箱和幻想工坊 nan17 胸挂。夏安从Ⅲ开始，两款大背包仅提升减重。露营背包在上游每分钟重设后复核有效记录，箱子保留原有功能。游牧保冷箱须先清空物品和融水。所有来源模组均可选，未改 EX 路线。核心接口仍为 rc.2。待进档验收。
+
+B42.23.0 single-player update. Adds 36 IDs for 270 ordinary upgrades. Covers three GFL2 bags, 15 camping backpacks, 16 TorontoCase containers, the Nomad Cooler and the Fantasy Workshop nan17 chest rig. Cheyanne starts at tier III. The two large GFL2 packs retain native capacity. Valid upgrades survive the camping minute reset and case synchronization. Empty the cooler and drain its meltwater first. Providers remain optional. EX routing and the rc.2 API are unchanged. In-game checks pending.
+
+蘇清的容器升级 1.1.0-rc.2 — Build 42.23.0 单人
+
+单人兼容更新 · 2026-12-12
+右键背包选择「检查背包升级条件」。Knox Inventory 1.0 BETA 下，制作清单遗漏人物口袋时只补回主物品栏。升级前放下手中物品，卸下并清空背包和液体。仅检查条件，制作仍在原面板完成。
+Single-player compatibility update · 2026-12-12
+Right-click a bag and select “Check bag upgrade requirements”. On Knox Inventory 1.0 BETA, missing pockets are restored to the crafting sources. Unequip and empty the bag, including all liquids. Use the regular crafting panel to upgrade it.
+
 
 猫猫的帆布背包与归来之地大背包恢复 EX 超级升级。已做的普通升级可从原配方还原并领取既有返料，之后再做 EX。归来之地前后腰包继续使用普通升级。
 MaoMao's Canvas Backpack and HavenFall's large backpacks use EX upgrades. Restore any existing ordinary upgrade through its original recipe and collect the existing refund before applying EX. HavenFall waist packs still use ordinary upgrades.
@@ -12,7 +24,7 @@ https://github.com/suching8848/suqing-container-upgrade/blob/main/docs/current-s
 
 1.0.0整理为独立发布包，核心机制沿用已测试的0.2.2，并新增专用图标与封面。
 维护者已确认v1.0.0在个人Build 42.21单人环境中使用正常。
-v1.0.0客户端验证覆盖单人代表项；1.0.1四项及1.0.3返鲜餐盒仅离线检查，173项不代表全部逐件游戏内实测。
+v1.0.0客户端验证覆盖单人代表项；1.0.1四项及1.0.3返鲜餐盒仅离线检查，270项不代表全部逐件游戏内实测。
 既有版本已发布Steam创意工坊版本3823988025；本次1.0.3仍为未发布候选，GitHub同时提供源码与手动安装包。
 
 安装
@@ -35,10 +47,10 @@ v1.0.0客户端验证覆盖单人代表项；1.0.1四项及1.0.3返鲜餐盒仅�
 保留针剂过滤、最大物品尺寸10、腰包换位及既有有效强化记录；材料、技能、返料规则沿用。新增适配尚待游戏内验收。HavenFall大背包EX仍属于独立扩展。
 
 范围与名单
-当前启用模组按实际加载顺序清点，原版86个、模组106个来源容器ID（含无穿戴槽的返鲜餐盒）。
-支持173个（原版84、模组89）；1个仅供旧强化记录还原；18个明确排除。
-“最终适配物品名单.txt”逐件列出全部支持项，“适配名单.csv”列出全部192项与理由。
-名称相同但ID不同的朝向、尺寸、颜色分别统计，不代表173种独立外观。
+适配清单收录原版86个、模组224个来源容器ID（含无穿戴槽的返鲜餐盒）。
+支持270个（原版84、模组186）；22个仅供旧强化记录还原；18个明确排除。
+“最终适配物品名单.txt”逐件列出全部支持项，“适配名单.csv”列出全部310项与理由。
+名称相同但ID不同的朝向、尺寸、颜色分别统计，不代表270种独立外观。
 苏别璃原始装备的4件容器全部纳入；不改该模组原始装备机制。
 
 液体容器注意事项
@@ -48,7 +60,7 @@ v1.0.0客户端验证覆盖单人代表项；1.0.1四项及1.0.3返鲜餐盒仅�
 
 入口与操作
 只使用制作菜单“蘇清”分类和游戏原生快捷制作入口。
-没有自建右键菜单、悬浮信息、额外等级名称或成功失败弹字；技术结果写日志。
+右键可检查升级条件。没有悬浮信息、额外等级名称或成功失败弹字；技术结果写日志。
 将容器卸下、放入人物主物品栏、清空内部物品；有液体组件的容器还需排空液体。
 准备针、普通线、干净碎布条及皮革条，再选择当前下一档配方。
 针保留，普通满卷线20用量。材料、技能、制作时间沿用既有配方。
@@ -145,14 +157,14 @@ compatibility/registry.json 是唯一适配名单。运行Python3：
   python tools/build_compatibility.py
   python tools/build_compatibility.py --check
 生成运行时白名单、六个配方目标和名单；游戏运行不需要Python。
-未知ID默认不支持。没有周期扫描、世界扫描、掉落表改动或工坊文件覆盖。
+未知ID默认不支持。露营联动在上游每个游戏分钟重设后复核角色携带的容器。无世界扫描、掉落表改动或工坊文件覆盖。
 独立Debug测试若在原生配方调试的图标面板遇到setPlaceholderText空引用，
 请避开该原生调试UI入口，改用Debug物品列表生成器准备物品，再用正常制作面板测试。
 该提示只说明测试入口，不增加自定义界面，也不把原生调试UI错误当作强化结果。
 本版面向Build 42.21单人模式。客户端代表项包括容量显示与还原返料等具体项目，
 维护者已确认v1.0.0在个人单人环境中使用正常。
 离线回归和源审计单独记录，不与游戏内验证混算。
-173项是适配支持范围，不表示173项均已逐件实测，也不据此扩大保存重进、装弹或其他场景的验收范围。
+270项是适配支持范围，不表示270项均已逐件实测，也不据此扩大保存重进、装弹或其他场景的验收范围。
 多人和专用服务器未验证，当前前置检查不开放联机强化与还原。
 验证扣料和返料时请关闭Debug免费制作/无限材料，用正常制作面板检查真实材料差额。
 完全退出并重启游戏后才加载新版Lua。本版不含EX。
@@ -174,7 +186,7 @@ compatibility/registry.json 是唯一适配名单。运行Python3：
 > Larger capacities and strong weight reduction substantially ease inventory management and transport decisions. Choose it to suit your play style.
 
 
-v1.0.3 · Project Zomboid Build 42.21 · Single-player
+v1.1.0-rc.2 · Project Zomboid Build 42.23.0 · Single-player
 
 Upgrade existing wearable containers and the specified single-handed freshness lunchbox with clean ripped sheets, leather strips and thread. The original item and its functions remain in place. Recipes use the native crafting category and quick-crafting entry points.
 
@@ -190,13 +202,13 @@ The Steam collection lists publicly subscribable Workshop items. It does not inc
 
 Features and supported scope
 
-- Explicit support for 173 exact item IDs: 84 vanilla and 89 audited mod items. Facing, size and color variants count separately.
+- Explicit support for 270 exact item IDs: 84 vanilla and 186 audited mod items. Facing, size and color variants count separately.
 - Five upgrade tiers, restoration to the original pre-upgrade specification, and a refund after successful restoration.
 - Supported front/back swaps, same-ID clothing replacements and 8 native size-conversion recipes preserve valid upgrade records.
 - The two Raccoon City containers retain their sandbox and character-trait calculations; their existing capacity tooltip line is corrected.
-- Dedicated portrait, upgrade/restore icons and cover. No custom context menu, extra tier tooltip area or success/failure floating text.
+- Dedicated portrait, upgrade/restore icons and cover. Right-click to check eligibility. Craft through the existing recipes.
 
-See the 173 supported IDs: https://github.com/suching8848/suqing-container-upgrade/blob/main/SuQingContainerUpgrade/最终适配物品名单.txt and the complete classification of 192 entries and restrictions: https://github.com/suching8848/suqing-container-upgrade/blob/main/SuQingContainerUpgrade/适配名单.csv. The latter also contains 1 restore-only entry and 18 exclusions. Unknown IDs are unsupported.
+See 最终适配物品名单.txt for the 270 supported IDs and 适配名单.csv for all 310 entries, including 22 restore-only IDs and 18 exclusions. Unknown IDs are unsupported.
 
 Specified containers from Fantasy Workshop, 2DimensionWardrobe, Backpack System, SuPrimitiveEquipment, They Knew Continued, Raccoon City, SafeWayHamlet and MFS are supported. You do not need all these mods to upgrade vanilla containers. Each source mod still supplies its own items.
 
@@ -285,7 +297,7 @@ Upgrades change managed capacity, weight reduction and this mod's records on the
 
 Validation scope
 
-The maintainer confirmed normal use of v1.0.0 in their own Build 42.21 single-player environment, covering representative items. v1.0.1 incorporated four ordinary integrations from an existing independent patch. Offline checks and gameplay acceptance for the additions are tracked separately. The support count of 173 does not mean every item has been tested individually, or that all reload, save/reload or mod-combination scenarios have passed.
+The maintainer confirmed normal use of v1.0.0 in their own Build 42.21 single-player environment, covering representative items. v1.0.1 incorporated four ordinary integrations from an existing independent patch. Offline checks and gameplay acceptance for the additions are tracked separately. The support count of 270 does not mean every item has been tested individually, or that all reload, save/reload or mod-combination scenarios have passed.
 
 This release is single-player only. Multiplayer and dedicated servers are unvalidated; the current preconditions do not allow upgrading or restoration in multiplayer. See testing guidance: https://github.com/suching8848/suqing-container-upgrade/blob/main/docs/TESTING.en.md.
 
@@ -307,7 +319,7 @@ See CHANGELOG: https://github.com/suching8848/suqing-container-upgrade/blob/main
 
 Additional detailed behavior and recovery notes
 
-The audited source inventory contains 192 audited container IDs: 86 vanilla and 106 mod IDs, including the single-handed lunchbox with no wearable slot. Of these, 173 are supported (84 vanilla + 89 mod), 1 is restore-only and 18 are excluded. Identically named facing/size/color variants count as separate IDs, not 173 distinct appearances. All 4 SuPrimitiveEquipment containers are included without replacing that mod's equipment mechanics.
+The audited source inventory contains 310 audited container IDs: 86 vanilla and 224 mod IDs, including the single-handed lunchbox with no wearable slot. Of these, 270 are supported (84 vanilla + 186 mod), 22 are restore-only and 18 are excluded. Identically named facing/size/color variants count as separate IDs, not 270 distinct appearances. All 4 SuPrimitiveEquipment containers are included without replacing that mod's equipment mechanics.
 
 The mod adds no custom floating tier names or success/failure text; technical results go to the log. Recipe materials, skill gates and action times follow the existing recipes. Higher existing weight reduction, including 99 or 100, is not reduced. The safety cap uses actual fixed item weight, not the current amount of fluid.
 
@@ -331,8 +343,8 @@ Property setters are checked before crafting. A later failure independently atte
 Already emitted native events, experience and crafting history cannot all be undone. A permanent failure in an external setter may prevent recovery; the log reports failure. One successful command or action animation does not establish gameplay acceptance.
 
 Debug and validation
-Python is needed only for registry maintenance, not gameplay. Unknown IDs remain unsupported. The mod adds no periodic/world scan, loot-table changes or overwrites of Workshop source files. If the native recipe debug icon panel raises a setPlaceholderText null-reference error, use the debug item-list spawner to prepare items and then use the normal crafting panel. That debug-UI error is not proof of upgrade success or failure.
-Disable Debug free-crafting/infinite-material settings when checking actual payment and refunds. Observe real inventory differences in the normal crafting panel. Restart the game completely before testing updated Lua. Representative v1.0.0 client checks and offline regression/source audits are separate; 173 supported IDs do not mean 173 individually tested items or complete save/reload/loading coverage. Multiplayer and dedicated servers remain unvalidated and their upgrade/restore preconditions are rejected. EX is not included.
+Python is needed only for registry maintenance, not gameplay. Unknown IDs remain unsupported. The camping integration checks carried containers after each in-game minute reset. No world scans, loot changes or Workshop overwrites. If the native recipe debug icon panel raises a setPlaceholderText null-reference error, use the debug item-list spawner to prepare items and then use the normal crafting panel. That debug-UI error is not proof of upgrade success or failure.
+Disable Debug free-crafting/infinite-material settings when checking actual payment and refunds. Observe real inventory differences in the normal crafting panel. Restart the game completely before testing updated Lua. Representative v1.0.0 client checks and offline regression/source audits are separate; 270 supported IDs do not mean 173 individually tested items or complete save/reload/loading coverage. Multiplayer and dedicated servers remain unvalidated and their upgrade/restore preconditions are rejected. EX is not included.
 
 Source and artwork
 The source is public but has no separately attached open-source license. The cover, portrait and recipe icons were made with AI assistance using the maintainer-approved character reference. No blanket MIT or other asset license is granted. The original game's and supported mods' rights remain with their authors. See the linked asset notes for the boundaries.
